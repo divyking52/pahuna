@@ -1021,19 +1021,6 @@
       background: linear-gradient(270deg, transparent, var(--gold-bright));
     }
 
-    .hero-subtitle {
-      margin-top: clamp(16px, 2.2vh, 24px);
-      font-family: var(--font-display);
-      font-style: italic;
-      font-size: clamp(1.1rem, 1.72vw, 1.52rem);
-      font-weight: 400;
-      line-height: 1.4;
-      color: var(--ivory-soft);
-      text-shadow: 0 2px 18px rgba(24, 11, 7, 0.88);
-      max-width: 430px;
-      will-change: transform, opacity;
-    }
-
     .hero-ctas {
       display: flex;
       flex-wrap: wrap;
@@ -2719,13 +2706,6 @@
         width: 22px;
       }
 
-      .hero-subtitle {
-        margin-top: 14px;
-        font-size: clamp(1.04rem, 4.2vw, 1.24rem);
-        line-height: 1.38;
-        max-width: 290px;
-      }
-
       .hero-ctas {
         flex-direction: column;
         width: 100%;
@@ -3389,10 +3369,6 @@
               <p class="hero-signature">BY AMAR PUNJABI</p>
             </div>
 
-            <p class="hero-subtitle" id="heroSubtitle">
-              Where Royal Heritage Meets the Art of Hospitality.
-            </p>
-
             <div class="hero-ctas" id="heroCtas">
               <button type="button" class="cta-btn cta-btn--primary magnetic" id="ctaDiscover">
                 <span class="cta-btn__text">Discover the Experience</span>
@@ -3728,7 +3704,6 @@
         heroEyebrow: document.getElementById('heroEyebrow'),
         heroTitleWrap: document.getElementById('heroTitleWrap'),
         heroTitle: document.getElementById('heroTitle'),
-        heroSubtitle: document.getElementById('heroSubtitle'),
         heroCtas: document.getElementById('heroCtas'),
         ctaDiscover: document.getElementById('ctaDiscover'),
         ctaExploreMenu: document.getElementById('ctaExploreMenu'),
@@ -4283,12 +4258,6 @@
           0.05
         );
 
-        master.fromTo(dom.heroSubtitle,
-          { y: 0, opacity: 1 },
-          { y: -38, opacity: 0, duration: 0.17, ease: 'power2.in' },
-          0.07
-        );
-
         master.fromTo(dom.heroEyebrow,
           { y: 0, opacity: 1 },
           { y: -30, opacity: 0, duration: 0.15, ease: 'power2.in' },
@@ -4547,7 +4516,7 @@
         /* STAGE 1 (0.00 -> 0.34): Royal Elephant Gateway (5L 6-Plane Depth) */
         mobileTl.fromTo(dom.scrollCue, { opacity: 1, y: 0 }, { opacity: 0, y: 14, duration: 0.08, ease: 'power2.in' }, 0.01);
         mobileTl.fromTo(dom.heroHalo, { opacity: 1 }, { opacity: 0.14, duration: 0.16, ease: 'power1.inOut' }, 0.03);
-        mobileTl.fromTo([dom.heroEyebrow, dom.heroSubtitle, dom.heroCtas],
+        mobileTl.fromTo([dom.heroEyebrow, dom.heroCtas],
           { y: 0, opacity: 1 },
           { y: -22, opacity: 0, stagger: 0.018, duration: 0.12, ease: 'power2.in' },
           0.03
